@@ -59,6 +59,8 @@ Other awesome links & resources!
 * [SQLZoo](https://sqlzoo.net/) - SQL Tutorial.
 * [Scaler Topics](https://www.scaler.com/topics/sql/) - Learn basic and advanced concepts of SQL.
 * [InetrviewBit](https://www.interviewbit.com/sql-cheat-sheet/) - Learn SQL: Basic to Advanced Concepts.
+* [Skillancy SQL Tutorial](https://skillancy.in/learn/sql) - Free SQL tutorial with 40 step-by-step lessons on a real e-commerce dataset, from SELECT to joins, CTEs and window functions.
+* [Skillancy SQL Interview Questions](https://skillancy.in/practice/sql-questions) - 100 free SQL interview practice questions for data analysts, checked instantly in an in-browser Postgres. No signup.
 
 ## Conferences
 
