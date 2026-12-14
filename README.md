@@ -46,6 +46,7 @@ SQL-related awesome list.
 * [Rumba RDBM](https://www.dbinvent.com/) - Database schema migration tool, plain-SQL, and declarative schema definition supported.
 * [Liquibase](https://www.liquibase.org/) - Manage database changes with ease.
 * [PixQL](https://github.com/Phildo/pixQL) - SQL for image processing.
+* [QuorumProof C# vs SQL Server Rounding Calculator](https://quorumproof.com/tools/dotnet-bankers-rounding-tester/) - Free browser calculator comparing C# decimal Math.Round and SQL Server ROUND on half-cent tax amounts.
 * [SQL Fiddle](http://sqlfiddle.com/) - A tool for easy online testing and sharing of database problems and their solution.
 * [SQLPad](http://rickbergfalk.github.io/sqlpad/#/) - A web app for writing and running SQL queries and visualizing the results.
 * [EverSQL](https://www.eversql.com/) - Automated query optimizer, performance monitor and analyser, powered by AI.
