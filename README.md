@@ -44,6 +44,7 @@ SQL-related awesome list.
 * [ERAlchemy](https://github.com/Alexis-benoist/eralchemy) - Entity Relation Diagrams generation tool.
 * [Flyway](https://flywaydb.org/) - Version control for a database.
 * [Rumba RDBM](https://www.dbinvent.com/) - Database schema migration tool, plain-SQL, and declarative schema definition supported.
+* [KlinSQL](https://s9ss.github.io/klinsql-releases/) - Free local-first desktop SQL workbench for Windows, supporting PostgreSQL, MySQL and SQLite.
 * [Liquibase](https://www.liquibase.org/) - Manage database changes with ease.
 * [PixQL](https://github.com/Phildo/pixQL) - SQL for image processing.
 * [SQL Fiddle](http://sqlfiddle.com/) - A tool for easy online testing and sharing of database problems and their solution.
